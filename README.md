@@ -1,8 +1,8 @@
 # THREAD THE DUSK
 
-![make.fun](https://make.fun/badge/best-flight-game-20261219-1200.svg)
-![rank](https://make.fun/badge/best-flight-game-20261219-1200/Kingcol-Lau/thread-the-dusk-20261219/rank.svg)
-![reward](https://make.fun/badge/best-flight-game-20261219-1200/Kingcol-Lau/thread-the-dusk-20261219/reward.svg)
+[![make.fun · best-flight-game-20261219-1200](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261219-1200/Kingcol-Lau/thread-the-dusk-20261219/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261219-1200/Kingcol-Lau/thread-the-dusk-20261219/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
 
 Every ring you thread pushes sunset back 30 seconds — land before dark.
 12 sorties, 36 rings, 6 isles, 4 aircraft, 18 refits, 24 feats, 3 weathers.
