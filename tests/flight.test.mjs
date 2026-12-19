@@ -1,0 +1,17 @@
+import assert from 'node:assert';
+import { SORTIES, AIRCRAFT, REFITS, FEATS } from '../game/src/world.js';
+import { newFlight, stepFlight, gradeLanding } from '../game/src/flight-model.js';
+import { newGame, startSortie, chooseRefit } from '../game/src/state.js';
+assert.equal(SORTIES.length,12); assert.equal(AIRCRAFT.length,4);
+assert.equal(REFITS.length,18); assert.equal(FEATS.length,24);
+const s=SORTIES[0], f=newFlight(s,AIRCRAFT[0]);
+f.z=s.rings[0].z; f.x=s.rings[0].x; f.y=s.rings[0].y; const dusk=f.dusk;
+stepFlight(f,s,AIRCRAFT[0],{},0.016);
+assert.equal(f.ringsTaken,1); assert.ok(f.dusk>dusk+29,'ring adds 30s dusk');
+const g=newGame(); startSortie(g,0); assert.equal(g.screen,'flying');
+g.screen='refit'; chooseRefit(g,0); assert.equal(g.sortie.index,1);
+assert.ok(gradeLanding({x:0,speed:120,bank:0,dusk:20}).ok);
+assert.ok(!gradeLanding({x:900,speed:120,bank:0,dusk:20}).ok);
+const dark=newFlight(s,AIRCRAFT[0]); dark.dusk=0.01; stepFlight(dark,s,AIRCRAFT[0],{},0.05);
+assert.equal(dark.state,'lost');
+console.log('flight tests pass');
